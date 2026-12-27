@@ -12,7 +12,7 @@ const WEDDING = {
 
   start: '2027-02-11T07:30:00+05:30',     // the muhurtham; drives the countdown
   end: '2027-02-11T09:00:00+05:30',
-  dateLong: 'Thursday, 11 February 2027',
+  dateLong: 'Soon to Be announced',
   city: 'Karur',
   invite: 'invite you to celebrate their wedding',
   threshold: 'Through these doors, two families become one.',
